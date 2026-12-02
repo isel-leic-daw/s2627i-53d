@@ -1,0 +1,19 @@
+# Designing Web Application
+
+## Client
+
+## Server
+
+
+## API
+
+### Which resources
+
+
+Descrição: The users resource represents all application users
+URI: /users
+Supported Operations: POST
+
+
+
+
